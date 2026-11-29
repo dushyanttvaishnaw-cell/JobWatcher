@@ -1,160 +1,160 @@
 {
 "boards": {
-"adzuna:analyst": "2026-11-29T00:55:13.968686+00:00",
-"adzuna:coordinator": "2026-11-29T00:55:13.968686+00:00",
-"adzuna:supply chain": "2026-11-29T00:55:13.968686+00:00",
-"ashby:benchling|Benchling": "2026-11-29T01:20:16.385120+00:00",
-"ashby:cohere|Cohere": "2026-11-29T01:20:16.385120+00:00",
-"ashby:deel|Deel": "2026-11-29T01:20:16.385120+00:00",
-"ashby:flock|Flock": "2026-11-29T01:20:16.385120+00:00",
-"ashby:harvey|Harvey": "2026-11-29T01:20:16.385120+00:00",
-"ashby:hightouch|Hightouch": "2026-11-29T01:20:16.385120+00:00",
-"ashby:linear|Linear": "2026-11-29T01:20:16.385120+00:00",
-"ashby:mercury|Mercury": "2026-11-29T01:20:16.385120+00:00",
-"ashby:modal|Modal": "2026-11-29T01:20:16.385120+00:00",
-"ashby:notion|Notion": "2026-11-29T01:20:16.385120+00:00",
-"ashby:openai|OpenAI": "2026-11-29T01:20:16.385120+00:00",
-"ashby:perplexity|Perplexity": "2026-11-29T01:20:16.385120+00:00",
-"ashby:ramp|Ramp": "2026-11-29T01:20:16.385120+00:00",
-"ashby:replit|Replit": "2026-11-29T01:20:16.385120+00:00",
-"ashby:vanta|Vanta": "2026-11-29T01:20:16.385120+00:00",
-"ashby:watershed|Watershed": "2026-11-29T01:20:16.385120+00:00",
-"ashby:zapier|Zapier": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:affirm|Affirm": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:airbnb|Airbnb": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:airtable|Airtable": "2026-11-29T01:20:16.385120+00:00",
+"adzuna:analyst": "2026-11-29T01:25:12.379084+00:00",
+"adzuna:coordinator": "2026-11-29T01:25:12.379084+00:00",
+"adzuna:supply chain": "2026-11-29T01:25:12.379084+00:00",
+"ashby:benchling|Benchling": "2026-11-29T01:25:12.379084+00:00",
+"ashby:cohere|Cohere": "2026-11-29T01:25:12.379084+00:00",
+"ashby:deel|Deel": "2026-11-29T01:25:12.379084+00:00",
+"ashby:flock|Flock": "2026-11-29T01:25:12.379084+00:00",
+"ashby:harvey|Harvey": "2026-11-29T01:25:12.379084+00:00",
+"ashby:hightouch|Hightouch": "2026-11-29T01:25:12.379084+00:00",
+"ashby:linear|Linear": "2026-11-29T01:25:12.379084+00:00",
+"ashby:mercury|Mercury": "2026-11-29T01:25:12.379084+00:00",
+"ashby:modal|Modal": "2026-11-29T01:25:12.379084+00:00",
+"ashby:notion|Notion": "2026-11-29T01:25:12.379084+00:00",
+"ashby:openai|OpenAI": "2026-11-29T01:25:12.379084+00:00",
+"ashby:perplexity|Perplexity": "2026-11-29T01:25:12.379084+00:00",
+"ashby:ramp|Ramp": "2026-11-29T01:25:12.379084+00:00",
+"ashby:replit|Replit": "2026-11-29T01:25:12.379084+00:00",
+"ashby:vanta|Vanta": "2026-11-29T01:25:12.379084+00:00",
+"ashby:watershed|Watershed": "2026-11-29T01:25:12.379084+00:00",
+"ashby:zapier|Zapier": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:affirm|Affirm": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:airbnb|Airbnb": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:airtable|Airtable": "2026-11-29T01:25:12.379084+00:00",
 "greenhouse:amplitude|Amplitude": "2026-09-28T18:40:14.396884+00:00",
-"greenhouse:andurilindustries|Anduril": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:anthropic|Anthropic": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:apptronik|Apptronik": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:asana|Asana": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:attentive|Attentive": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:axon|Axon": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:betterment|Betterment": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:bombas|Bombas": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:brex|Brex": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:calendly|Calendly": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:carta|Carta": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:chime|Chime": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:cloudflare|Cloudflare": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:coinbase|Coinbase": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:coursera|Coursera": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:databricks|Databricks": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:datadog|Datadog": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:discord|Discord": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:doordashusa|DoorDash": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:dropbox|Dropbox": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:duolingo|Duolingo": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:elastic|Elastic": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:everlane|Everlane": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:faire|Faire": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:figma|Figma": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:fivetran|Fivetran": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:flatironhealth|Flatiron Health": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:flexport|Flexport": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:formlabs|Formlabs": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:gemini|Gemini": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:gitlab|GitLab": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:gomotive|Motive": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:gusto|Gusto": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:hellofresh|HelloFresh": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:hubspotjobs|HubSpot": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:instacart|Instacart": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:intercom|Intercom": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:justworks|Justworks": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:komodohealth|Komodo Health": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:lattice|Lattice": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:lucidmotors|Lucid Motors": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:lyft|Lyft": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:masterclass|MasterClass": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:misfitsmarket|Misfits Market": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:mixpanel|Mixpanel": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:modernhealth|Modern Health": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:mongodb|MongoDB": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:nextdoor|Nextdoor": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:nuro|Nuro": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:okta|Okta": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:oscar|Oscar Health": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:parachutehealth|Parachute Health": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:peloton|Peloton": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:pinterest|Pinterest": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:podium81|Podium": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:qualtrics|Qualtrics": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:reddit|Reddit": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:relativity|Relativity Space": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:robinhood|Robinhood": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:roblox|Roblox": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:samsara|Samsara": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:scaleai|Scale AI": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:sigmacomputing|Sigma Computing": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:sofi|SoFi": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:spacex|SpaceX": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:squarespace|Squarespace": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:stitchfix|Stitch Fix": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:stripe|Stripe": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:sweetgreen|Sweetgreen": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:tebra|Tebra": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:toast|Toast": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:twilio|Twilio": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:udemy|Udemy": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:vercel|Vercel": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:verkada|Verkada": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:waymo|Waymo": "2026-11-29T01:20:16.385120+00:00",
-"greenhouse:zocdoc|Zocdoc": "2026-11-29T01:20:16.385120+00:00",
-"himalayas:all": "2026-11-29T00:55:13.968686+00:00",
-"jobicy:usa": "2026-11-29T00:25:12.693315+00:00",
+"greenhouse:andurilindustries|Anduril": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:anthropic|Anthropic": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:apptronik|Apptronik": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:asana|Asana": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:attentive|Attentive": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:axon|Axon": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:betterment|Betterment": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:bombas|Bombas": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:brex|Brex": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:calendly|Calendly": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:carta|Carta": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:chime|Chime": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:cloudflare|Cloudflare": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:coinbase|Coinbase": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:coursera|Coursera": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:databricks|Databricks": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:datadog|Datadog": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:discord|Discord": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:doordashusa|DoorDash": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:dropbox|Dropbox": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:duolingo|Duolingo": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:elastic|Elastic": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:everlane|Everlane": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:faire|Faire": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:figma|Figma": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:fivetran|Fivetran": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:flatironhealth|Flatiron Health": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:flexport|Flexport": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:formlabs|Formlabs": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:gemini|Gemini": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:gitlab|GitLab": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:gomotive|Motive": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:gusto|Gusto": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:hellofresh|HelloFresh": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:hubspotjobs|HubSpot": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:instacart|Instacart": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:intercom|Intercom": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:justworks|Justworks": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:komodohealth|Komodo Health": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:lattice|Lattice": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:lucidmotors|Lucid Motors": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:lyft|Lyft": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:masterclass|MasterClass": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:misfitsmarket|Misfits Market": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:mixpanel|Mixpanel": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:modernhealth|Modern Health": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:mongodb|MongoDB": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:nextdoor|Nextdoor": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:nuro|Nuro": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:okta|Okta": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:oscar|Oscar Health": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:parachutehealth|Parachute Health": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:peloton|Peloton": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:pinterest|Pinterest": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:podium81|Podium": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:qualtrics|Qualtrics": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:reddit|Reddit": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:relativity|Relativity Space": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:robinhood|Robinhood": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:roblox|Roblox": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:samsara|Samsara": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:scaleai|Scale AI": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:sigmacomputing|Sigma Computing": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:sofi|SoFi": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:spacex|SpaceX": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:squarespace|Squarespace": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:stitchfix|Stitch Fix": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:stripe|Stripe": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:sweetgreen|Sweetgreen": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:tebra|Tebra": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:toast|Toast": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:twilio|Twilio": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:udemy|Udemy": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:vercel|Vercel": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:verkada|Verkada": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:waymo|Waymo": "2026-11-29T01:25:12.379084+00:00",
+"greenhouse:zocdoc|Zocdoc": "2026-11-29T01:25:12.379084+00:00",
+"himalayas:all": "2026-11-29T01:25:12.379084+00:00",
+"jobicy:usa": "2026-11-29T01:25:12.379084+00:00",
 "lever:aircall|Aircall": "2026-11-02T01:30:17.066178+00:00",
-"lever:brightwheel|brightwheel": "2026-11-29T01:20:16.385120+00:00",
-"lever:cscgeneration-2|CSC Generation": "2026-11-29T01:20:16.385120+00:00",
-"lever:greenlight|Greenlight": "2026-11-29T01:20:16.385120+00:00",
-"lever:highspot|Highspot": "2026-11-29T01:20:16.385120+00:00",
+"lever:brightwheel|brightwheel": "2026-11-29T01:25:12.379084+00:00",
+"lever:cscgeneration-2|CSC Generation": "2026-11-29T01:25:12.379084+00:00",
+"lever:greenlight|Greenlight": "2026-11-29T01:25:12.379084+00:00",
+"lever:highspot|Highspot": "2026-11-29T01:25:12.379084+00:00",
 "lever:jobgether|Jobgether": "2026-10-05T20:56:35.253653+00:00",
-"lever:kpmg|KPMG": "2026-11-29T01:20:16.385120+00:00",
-"lever:outreach|Outreach": "2026-11-29T01:20:16.385120+00:00",
-"lever:palantir|Palantir": "2026-11-29T01:20:16.385120+00:00",
-"lever:shieldai|Shield AI": "2026-11-29T01:20:16.385120+00:00",
-"lever:spotify|Spotify": "2026-11-29T01:20:16.385120+00:00",
-"lever:veeva|Veeva Systems": "2026-11-29T01:20:16.385120+00:00",
-"lever:whoop|WHOOP": "2026-11-29T01:20:16.385120+00:00",
-"lever:zoox|Zoox": "2026-11-29T01:20:16.385120+00:00",
-"remoteok:all": "2026-11-29T00:55:13.968686+00:00",
-"smartrecruiters:AbbVie|AbbVie": "2026-11-29T01:20:16.385120+00:00",
-"smartrecruiters:BoschGroup|Bosch": "2026-11-29T01:20:16.385120+00:00",
-"smartrecruiters:Equinox|Equinox": "2026-11-29T01:20:16.385120+00:00",
-"smartrecruiters:Experian|Experian": "2026-11-29T01:20:16.385120+00:00",
-"smartrecruiters:IKEA|IKEA": "2026-11-29T01:20:16.385120+00:00",
-"smartrecruiters:Sephora|Sephora": "2026-11-29T01:20:16.385120+00:00",
-"smartrecruiters:ServiceNow|ServiceNow": "2026-11-29T01:20:16.385120+00:00",
-"smartrecruiters:Skechers|Skechers": "2026-11-29T01:20:16.385120+00:00",
-"smartrecruiters:Visa|Visa": "2026-11-29T01:20:16.385120+00:00",
-"smartrecruiters:WesternDigital|Western Digital": "2026-11-29T01:20:16.385120+00:00",
-"workday:3m.wd1.myworkdayjobs.com|3m|Search|3M": "2026-11-29T01:20:16.385120+00:00",
-"workday:abbott.wd5.myworkdayjobs.com|abbott|abbottcareers|Abbott": "2026-11-29T01:20:16.385120+00:00",
-"workday:adobe.wd5.myworkdayjobs.com|adobe|external_experienced|Adobe": "2026-11-29T01:20:16.385120+00:00",
-"workday:autodesk.wd1.myworkdayjobs.com|autodesk|Ext|Autodesk": "2026-11-29T01:20:16.385120+00:00",
-"workday:boeing.wd1.myworkdayjobs.com|boeing|EXTERNAL_CAREERS|Boeing": "2026-11-29T01:20:16.385120+00:00",
-"workday:capitalone.wd12.myworkdayjobs.com|capitalone|Capital_One|Capital One": "2026-11-29T01:20:16.385120+00:00",
-"workday:cardinalhealth.wd1.myworkdayjobs.com|cardinalhealth|EXT|Cardinal Health": "2026-11-29T01:20:16.385120+00:00",
-"workday:crowdstrike.wd5.myworkdayjobs.com|crowdstrike|crowdstrikecareers|CrowdStrike": "2026-11-29T01:20:16.385120+00:00",
-"workday:cvshealth.wd1.myworkdayjobs.com|cvshealth|CVS_Health_Careers|CVS Health": "2026-11-29T01:20:16.385120+00:00",
-"workday:generalmotors.wd5.myworkdayjobs.com|generalmotors|Careers_GM|General Motors": "2026-11-29T01:20:16.385120+00:00",
-"workday:globalhr.wd5.myworkdayjobs.com|globalhr|REC_RTX_Ext_Gateway|RTX": "2026-11-29T01:20:16.385120+00:00",
-"workday:hp.wd5.myworkdayjobs.com|hp|ExternalCareerSite|HP": "2026-11-29T01:20:16.385120+00:00",
-"workday:illumina.wd1.myworkdayjobs.com|illumina|illumina-careers|Illumina": "2026-11-29T01:20:16.385120+00:00",
-"workday:intel.wd1.myworkdayjobs.com|intel|External|Intel": "2026-11-29T01:20:16.385120+00:00",
-"workday:mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCareers|Mastercard": "2026-11-29T01:20:16.385120+00:00",
-"workday:mckesson.wd3.myworkdayjobs.com|mckesson|External_Careers|McKesson": "2026-11-29T01:20:16.385120+00:00",
-"workday:medtronic.wd1.myworkdayjobs.com|medtronic|MedtronicCareers|Medtronic": "2026-11-29T01:20:16.385120+00:00",
-"workday:motorolasolutions.wd5.myworkdayjobs.com|motorolasolutions|Careers|Motorola Solutions": "2026-11-29T01:20:16.385120+00:00",
-"workday:nike.wd1.myworkdayjobs.com|nike|nke|Nike": "2026-11-29T01:20:16.385120+00:00",
-"workday:nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite|NVIDIA": "2026-11-29T01:20:16.385120+00:00",
-"workday:paypal.wd1.myworkdayjobs.com|paypal|jobs|PayPal": "2026-11-29T01:20:16.385120+00:00",
-"workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site|Salesforce": "2026-11-29T01:20:16.385120+00:00",
-"workday:target.wd5.myworkdayjobs.com|target|targetcareers|Target": "2026-11-29T01:20:16.385120+00:00",
-"workday:thermofisher.wd5.myworkdayjobs.com|thermofisher|ThermoFisherCareers|Thermo Fisher": "2026-11-29T01:20:16.385120+00:00",
-"workday:workday.wd5.myworkdayjobs.com|workday|Workday|Workday": "2026-11-29T01:20:16.385120+00:00",
-"workday:zillow.wd5.myworkdayjobs.com|zillow|Zillow_Group_External|Zillow": "2026-11-29T01:20:16.385120+00:00",
-"wwr:all": "2026-11-29T01:10:15.410767+00:00"
+"lever:kpmg|KPMG": "2026-11-29T01:25:12.379084+00:00",
+"lever:outreach|Outreach": "2026-11-29T01:25:12.379084+00:00",
+"lever:palantir|Palantir": "2026-11-29T01:25:12.379084+00:00",
+"lever:shieldai|Shield AI": "2026-11-29T01:25:12.379084+00:00",
+"lever:spotify|Spotify": "2026-11-29T01:25:12.379084+00:00",
+"lever:veeva|Veeva Systems": "2026-11-29T01:25:12.379084+00:00",
+"lever:whoop|WHOOP": "2026-11-29T01:25:12.379084+00:00",
+"lever:zoox|Zoox": "2026-11-29T01:25:12.379084+00:00",
+"remoteok:all": "2026-11-29T01:25:12.379084+00:00",
+"smartrecruiters:AbbVie|AbbVie": "2026-11-29T01:25:12.379084+00:00",
+"smartrecruiters:BoschGroup|Bosch": "2026-11-29T01:25:12.379084+00:00",
+"smartrecruiters:Equinox|Equinox": "2026-11-29T01:25:12.379084+00:00",
+"smartrecruiters:Experian|Experian": "2026-11-29T01:25:12.379084+00:00",
+"smartrecruiters:IKEA|IKEA": "2026-11-29T01:25:12.379084+00:00",
+"smartrecruiters:Sephora|Sephora": "2026-11-29T01:25:12.379084+00:00",
+"smartrecruiters:ServiceNow|ServiceNow": "2026-11-29T01:25:12.379084+00:00",
+"smartrecruiters:Skechers|Skechers": "2026-11-29T01:25:12.379084+00:00",
+"smartrecruiters:Visa|Visa": "2026-11-29T01:25:12.379084+00:00",
+"smartrecruiters:WesternDigital|Western Digital": "2026-11-29T01:25:12.379084+00:00",
+"workday:3m.wd1.myworkdayjobs.com|3m|Search|3M": "2026-11-29T01:25:12.379084+00:00",
+"workday:abbott.wd5.myworkdayjobs.com|abbott|abbottcareers|Abbott": "2026-11-29T01:25:12.379084+00:00",
+"workday:adobe.wd5.myworkdayjobs.com|adobe|external_experienced|Adobe": "2026-11-29T01:25:12.379084+00:00",
+"workday:autodesk.wd1.myworkdayjobs.com|autodesk|Ext|Autodesk": "2026-11-29T01:25:12.379084+00:00",
+"workday:boeing.wd1.myworkdayjobs.com|boeing|EXTERNAL_CAREERS|Boeing": "2026-11-29T01:25:12.379084+00:00",
+"workday:capitalone.wd12.myworkdayjobs.com|capitalone|Capital_One|Capital One": "2026-11-29T01:25:12.379084+00:00",
+"workday:cardinalhealth.wd1.myworkdayjobs.com|cardinalhealth|EXT|Cardinal Health": "2026-11-29T01:25:12.379084+00:00",
+"workday:crowdstrike.wd5.myworkdayjobs.com|crowdstrike|crowdstrikecareers|CrowdStrike": "2026-11-29T01:25:12.379084+00:00",
+"workday:cvshealth.wd1.myworkdayjobs.com|cvshealth|CVS_Health_Careers|CVS Health": "2026-11-29T01:25:12.379084+00:00",
+"workday:generalmotors.wd5.myworkdayjobs.com|generalmotors|Careers_GM|General Motors": "2026-11-29T01:25:12.379084+00:00",
+"workday:globalhr.wd5.myworkdayjobs.com|globalhr|REC_RTX_Ext_Gateway|RTX": "2026-11-29T01:25:12.379084+00:00",
+"workday:hp.wd5.myworkdayjobs.com|hp|ExternalCareerSite|HP": "2026-11-29T01:25:12.379084+00:00",
+"workday:illumina.wd1.myworkdayjobs.com|illumina|illumina-careers|Illumina": "2026-11-29T01:25:12.379084+00:00",
+"workday:intel.wd1.myworkdayjobs.com|intel|External|Intel": "2026-11-29T01:25:12.379084+00:00",
+"workday:mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCareers|Mastercard": "2026-11-29T01:25:12.379084+00:00",
+"workday:mckesson.wd3.myworkdayjobs.com|mckesson|External_Careers|McKesson": "2026-11-29T01:25:12.379084+00:00",
+"workday:medtronic.wd1.myworkdayjobs.com|medtronic|MedtronicCareers|Medtronic": "2026-11-29T01:25:12.379084+00:00",
+"workday:motorolasolutions.wd5.myworkdayjobs.com|motorolasolutions|Careers|Motorola Solutions": "2026-11-29T01:25:12.379084+00:00",
+"workday:nike.wd1.myworkdayjobs.com|nike|nke|Nike": "2026-11-29T01:25:12.379084+00:00",
+"workday:nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite|NVIDIA": "2026-11-29T01:25:12.379084+00:00",
+"workday:paypal.wd1.myworkdayjobs.com|paypal|jobs|PayPal": "2026-11-29T01:25:12.379084+00:00",
+"workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site|Salesforce": "2026-11-29T01:25:12.379084+00:00",
+"workday:target.wd5.myworkdayjobs.com|target|targetcareers|Target": "2026-11-29T01:25:12.379084+00:00",
+"workday:thermofisher.wd5.myworkdayjobs.com|thermofisher|ThermoFisherCareers|Thermo Fisher": "2026-11-29T01:25:12.379084+00:00",
+"workday:workday.wd5.myworkdayjobs.com|workday|Workday|Workday": "2026-11-29T01:25:12.379084+00:00",
+"workday:zillow.wd5.myworkdayjobs.com|zillow|Zillow_Group_External|Zillow": "2026-11-29T01:25:12.379084+00:00",
+"wwr:all": "2026-11-29T01:25:12.379084+00:00"
 },
 "keys": {
 "24 seven talent|procurement analyst supply chain|ny state campus": {
@@ -792568,6 +792568,262 @@
 "skip": "title",
 "t": "2026-11-29T00:55:13.968686+00:00"
 },
+"adzuna:5982198902": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982198920": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982199153": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982199313": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982199877": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982199884": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200488": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200489": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200492": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200493": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200501": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200503": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200508": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200511": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200516": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200519": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200526": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200528": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200531": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200538": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200539": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200540": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200541": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200546": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200549": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200552": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200556": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200557": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200560": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200561": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200564": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200567": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200572": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200574": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200576": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200579": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200580": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200584": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200586": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200591": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200593": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200596": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200598": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200720": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200934": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982200960": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982201049": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982201053": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982201076": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982201194": {
+"skip": "old",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982201206": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982201213": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982201519": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982201569": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982201604": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982201607": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982201609": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982201630": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982201643": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982201708": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982202044": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982202930": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982203331": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"adzuna:5982203496": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
 "affirm|customer operations associate i|remote us": {
 "alerted": true,
 "src": "greenhouse:8040790003",
@@ -852052,10 +852308,6 @@
 "skip": "title",
 "t": "2026-10-01T16:20:12.952357+00:00"
 },
-"greenhouse:8239164": {
-"skip": "title",
-"t": "2026-09-30T01:25:11.103657+00:00"
-},
 "greenhouse:8239170": {
 "skip": "title",
 "t": "2026-09-30T07:05:16.996667+00:00"
@@ -900723,6 +900975,10 @@
 "skip": "title",
 "t": "2026-10-23T05:10:14.201635+00:00"
 },
+"himalayas:https://himalayas.app/companies/aethercore/jobs/digital-content-curator-french-greece": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
 "himalayas:https://himalayas.app/companies/aethercore/jobs/english-speaker-freelance-data-entry-role-fully-remote-6067724048": {
 "skip": "title",
 "t": "2026-11-28T19:25:13.107352+00:00"
@@ -900742,6 +900998,14 @@
 "himalayas:https://himalayas.app/companies/aethercore/jobs/german-speaking-customer-support-agent-full-remote": {
 "skip": "title",
 "t": "2026-11-28T23:25:13.027311+00:00"
+},
+"himalayas:https://himalayas.app/companies/aethercore/jobs/german-speaking-sales-or-digital-marketing-relocation": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"himalayas:https://himalayas.app/companies/aethercore/jobs/klantenservicemedewerker-met-nederlands-griekenland-remote-relocation": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
 },
 "himalayas:https://himalayas.app/companies/aethercore/jobs/kundeservicemedarbejder-med-dansk-graekenland-remote-relocation": {
 "skip": "title",
@@ -900839,6 +901103,10 @@
 "skip": "title",
 "t": "2026-11-28T17:25:12.705013+00:00"
 },
+"himalayas:https://himalayas.app/companies/aethercore/jobs/spanish-speaker-customer-support-agent-full-remote-freelance-8926022913": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
 "himalayas:https://himalayas.app/companies/aethercore/jobs/support-client-ventes-outbound-pour-freelances-francophones-100-teletravail-8749807015": {
 "skip": "title",
 "t": "2026-11-28T19:25:13.107352+00:00"
@@ -900846,6 +901114,10 @@
 "himalayas:https://himalayas.app/companies/aethercore/jobs/tech-support-agent-cloud-solutions-italian-polish-czech-hungar-or-spanish": {
 "skip": "title",
 "t": "2026-11-28T19:25:13.107352+00:00"
+},
+"himalayas:https://himalayas.app/companies/aethercore/jobs/trasferisciti-in-grecia-opportunita-ad-atene-e-da-remoto": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
 },
 "himalayas:https://himalayas.app/companies/aethercore/jobs/travel-advisor-with-german-crete": {
 "skip": "title",
@@ -900866,6 +901138,10 @@
 "himalayas:https://himalayas.app/companies/aethercore/jobs/work-remotely-in-a-different-country-you-choose-which-one-send-me-your-cv-now": {
 "skip": "title",
 "t": "2026-11-28T23:55:12.671987+00:00"
+},
+"himalayas:https://himalayas.app/companies/aethercore/jobs/your-language-skills-can-take-you-places-remote-jobs-available": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
 },
 "himalayas:https://himalayas.app/companies/aetonix/jobs/senior-product-designer": {
 "skip": "title",
@@ -905795,6 +906071,10 @@
 "skip": "title",
 "t": "2026-11-20T01:10:15.027584+00:00"
 },
+"himalayas:https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-ai-finance-agent-5222088860": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
 "himalayas:https://himalayas.app/companies/bjak/jobs/backend-developer-5621506046": {
 "skip": "title",
 "t": "2026-11-20T05:10:14.889338+00:00"
@@ -905802,6 +906082,10 @@
 "himalayas:https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-2893220370": {
 "skip": "title",
 "t": "2026-11-20T05:10:14.889338+00:00"
+},
+"himalayas:https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-4518484870": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
 },
 "himalayas:https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-5038778870": {
 "skip": "title",
@@ -906119,6 +906403,14 @@
 "skip": "title",
 "t": "2026-11-01T04:30:17.414618+00:00"
 },
+"himalayas:https://himalayas.app/companies/bjak/jobs/product-lead-ai-neobank-app-1373081305": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
+"himalayas:https://himalayas.app/companies/bjak/jobs/product-lead-ai-neobank-app-5850416227": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
 "himalayas:https://himalayas.app/companies/bjak/jobs/product-lead-ai-stockbroking-809981781": {
 "skip": "title",
 "t": "2026-11-01T03:00:23.166507+00:00"
@@ -906150,6 +906442,10 @@
 "himalayas:https://himalayas.app/companies/bjak/jobs/product-manager-ai-investing-9398277577": {
 "skip": "title",
 "t": "2026-11-27T03:55:12.795194+00:00"
+},
+"himalayas:https://himalayas.app/companies/bjak/jobs/product-manager-ai-neobank-app-1142057311": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
 },
 "himalayas:https://himalayas.app/companies/bjak/jobs/product-manager-ai-neobank-app-174359697": {
 "skip": "title",
@@ -906278,6 +906574,10 @@
 "himalayas:https://himalayas.app/companies/bjak/jobs/technical-product-lead-ai-stockbroking-app-7016627130": {
 "skip": "title",
 "t": "2026-11-03T07:00:20.507166+00:00"
+},
+"himalayas:https://himalayas.app/companies/bjak/jobs/technical-product-manager-6910428264": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
 },
 "himalayas:https://himalayas.app/companies/bjak/jobs/technical-product-manager-ai-finance-2722892746": {
 "skip": "title",
@@ -911003,6 +911303,10 @@
 "skip": "title",
 "t": "2026-11-15T02:00:19.603811+00:00"
 },
+"himalayas:https://himalayas.app/companies/clera/jobs/operations-intern-7324648175": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
 "himalayas:https://himalayas.app/companies/clera/jobs/operations-intern-8340617553": {
 "skip": "title",
 "t": "2026-11-09T02:50:15.411192+00:00"
@@ -911090,6 +911394,10 @@
 "himalayas:https://himalayas.app/companies/clicks-talent/jobs/new-influencer-talent-agent-template-2026-2149958251": {
 "skip": "title",
 "t": "2026-11-26T00:50:15.705980+00:00"
+},
+"himalayas:https://himalayas.app/companies/clicksign/jobs/value-stream-leader-product-leader-contract-intelligence": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
 },
 "himalayas:https://himalayas.app/companies/clifford-chance/jobs/operations-lead-18-month-ftc": {
 "skip": "title",
@@ -916739,6 +917047,10 @@
 "skip": "title",
 "t": "2026-10-20T19:40:16.828303+00:00"
 },
+"himalayas:https://himalayas.app/companies/engiflex/jobs/directeur-des-systemes-d-information-freelance-possible": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
 "himalayas:https://himalayas.app/companies/engiflex/jobs/domain-delivery-lead": {
 "skip": "title",
 "t": "2026-10-28T13:15:16.502409+00:00"
@@ -921583,6 +921895,10 @@
 "skip": "title",
 "t": "2026-10-28T13:15:16.502409+00:00"
 },
+"himalayas:https://himalayas.app/companies/global-language-strategies/jobs/polish-to-from-english-translator-and-editor": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
 "himalayas:https://himalayas.app/companies/global-language-strategies/jobs/thai-to-from-english-translator-and-editor-557019666": {
 "skip": "title",
 "t": "2026-10-17T23:35:11.180822+00:00"
@@ -923266,6 +923582,10 @@
 "himalayas:https://himalayas.app/companies/hercampus-com/jobs/integrated-marketing-intern-summer-2026": {
 "skip": "title",
 "t": "2026-10-30T08:20:15.383755+00:00"
+},
+"himalayas:https://himalayas.app/companies/hercules/jobs/technical-customer-support-engineer-north-america": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
 },
 "himalayas:https://himalayas.app/companies/heritage-holdings/jobs/portfolio-manager": {
 "skip": "title",
@@ -941903,6 +942223,10 @@
 "skip": "title",
 "t": "2026-11-24T00:20:15.320233+00:00"
 },
+"himalayas:https://himalayas.app/companies/pullsure/jobs/commercial-insurance-producer-trucking-large-accounts": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
+},
 "himalayas:https://himalayas.app/companies/pulmovant/jobs/executive-assistant-pulmovant": {
 "skip": "title",
 "t": "2026-10-12T05:05:12.543611+00:00"
@@ -945506,6 +945830,10 @@
 "himalayas:https://himalayas.app/companies/savvital/jobs/senior-accounting-associate": {
 "skip": "title",
 "t": "2026-11-23T12:15:14.965512+00:00"
+},
+"himalayas:https://himalayas.app/companies/savvital/jobs/senior-accounting-associate-1154436937": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
 },
 "himalayas:https://himalayas.app/companies/sayari/jobs/gtm-finance-manager-remote-us": {
 "skip": "title",
@@ -958298,6 +958626,10 @@
 "himalayas:https://himalayas.app/companies/yadimen-consulting-limited/jobs/finance-close-automation-solution-designer-sweden": {
 "skip": "title",
 "t": "2026-11-14T11:00:19.652288+00:00"
+},
+"himalayas:https://himalayas.app/companies/yadimen-consulting-limited/jobs/ot-compliance-engineer-gxp-lithuania": {
+"skip": "title",
+"t": "2026-11-29T01:25:12.379084+00:00"
 },
 "himalayas:https://himalayas.app/companies/yadimen-consulting-limited/jobs/ot-compliance-engineer-gxp-poland": {
 "skip": "title",
@@ -978309,10 +978641,6 @@
 "old": true,
 "t": "2026-10-09T15:00:19.747108+00:00"
 },
-"lever:3297c64f-51aa-460c-992e-bafa14e1bbd4": {
-"skip": "non-US",
-"t": "2026-09-30T01:25:11.103657+00:00"
-},
 "lever:329c3814-753a-4b43-9f44-4ff35acc6385": {
 "skip": "title",
 "t": "2026-10-05T06:50:14.069421+00:00"
@@ -980869,10 +981197,6 @@
 "old": true,
 "t": "2026-11-23T23:20:15.634321+00:00"
 },
-"lever:51695260-f5c9-41be-b89e-718fe7433df0": {
-"skip": "title",
-"t": "2026-09-30T01:25:11.103657+00:00"
-},
 "lever:5174e95b-2e0a-46f8-8db7-e2c837a0ac94": {
 "dup_of": "palantir|site reliability operations analyst|new york",
 "t": "2026-11-23T23:20:15.634321+00:00"
@@ -982777,10 +983101,6 @@
 "skip": "title",
 "t": "2026-10-02T08:45:12.493998+00:00"
 },
-"lever:688d1452-08da-44ee-b202-04750adf4a91": {
-"skip": "non-US",
-"t": "2026-09-30T01:25:11.103657+00:00"
-},
 "lever:68957dc0-a1e5-4f8c-9b43-384cb0067459": {
 "skip": "title",
 "t": "2026-10-05T07:50:14.418514+00:00"
@@ -982904,10 +983224,6 @@
 "lever:69df955f-a283-43ea-a029-f4383daa93a8": {
 "skip": "title",
 "t": "2026-11-03T23:00:22.456359+00:00"
-},
-"lever:69e295f9-65f7-442c-ac46-89cff726c380": {
-"skip": "title",
-"t": "2026-09-30T01:25:11.103657+00:00"
 },
 "lever:69e81379-e66a-48a6-a707-afcb9ea0f275": {
 "skip": "title",
@@ -984761,10 +985077,6 @@
 "skip": "title",
 "t": "2026-11-12T21:55:12.798977+00:00"
 },
-"lever:7e754610-6bf6-4a5e-bfc7-f362becc6cc6": {
-"skip": "non-US",
-"t": "2026-09-30T01:25:11.103657+00:00"
-},
 "lever:7e7e9a0f-e513-4480-a1ce-325dd6e24ab2": {
 "skip": "title",
 "t": "2026-10-02T06:25:12.253670+00:00"
@@ -985272,10 +985584,6 @@
 "lever:8480c968-4659-48e4-a05d-741ff31fe945": {
 "old": true,
 "t": "2026-10-14T14:40:16.032436+00:00"
-},
-"lever:84876d9c-bff1-4e17-9056-3b6be4459091": {
-"skip": "title",
-"t": "2026-09-30T01:25:11.103657+00:00"
 },
 "lever:84abdb7e-9c1d-4246-a068-7840bb908bcc": {
 "old": true,
@@ -986836,10 +987144,6 @@
 "lever:9567b1eb-f32b-4734-a673-476f0262179e": {
 "old": true,
 "t": "2026-11-23T23:20:15.634321+00:00"
-},
-"lever:9575dc8c-5789-4e78-8abc-620ed0061a33": {
-"skip": "non-US",
-"t": "2026-09-30T01:25:11.103657+00:00"
 },
 "lever:95874c28-bdf7-42bb-8f3c-39e75642dde2": {
 "old": true,
@@ -993452,10 +993756,6 @@
 "lever:e3a53a9d-e340-455d-9e63-071a58f79e57": {
 "skip": "title",
 "t": "2026-10-01T13:15:14.716039+00:00"
-},
-"lever:e3bafa47-06d7-4ceb-8ddf-5dd5b37be41b": {
-"skip": "non-US",
-"t": "2026-09-30T01:25:11.103657+00:00"
 },
 "lever:e3c3c84a-704f-4abd-844a-3844e5f2c7e0": {
 "skip": "title",
@@ -1030225,10 +1030525,6 @@
 "skip": "title",
 "t": "2026-10-08T17:15:14.504336+00:00"
 },
-"workday:R-87380": {
-"skip": "title",
-"t": "2026-09-30T01:25:11.103657+00:00"
-},
 "workday:R-87815": {
 "skip": "title",
 "t": "2026-10-29T17:55:12.603965+00:00"
@@ -1055228,10 +1055524,10 @@
 },
 "last_adzuna": "2026-10-05T20:56:35.253653+00:00",
 "last_poll": {
-"adzuna": "2026-11-29T00:55:13.968686+00:00",
-"himalayas": "2026-11-29T00:55:13.968686+00:00",
-"jobicy": "2026-11-29T00:25:12.693315+00:00",
-"remoteok": "2026-11-29T00:55:13.968686+00:00",
-"wwr": "2026-11-29T01:10:15.410767+00:00"
+"adzuna": "2026-11-29T01:25:12.379084+00:00",
+"himalayas": "2026-11-29T01:25:12.379084+00:00",
+"jobicy": "2026-11-29T01:25:12.379084+00:00",
+"remoteok": "2026-11-29T01:25:12.379084+00:00",
+"wwr": "2026-11-29T01:25:12.379084+00:00"
 }
 }
