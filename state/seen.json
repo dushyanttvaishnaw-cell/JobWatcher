@@ -1,160 +1,160 @@
 {
 "boards": {
-"adzuna:analyst": "2026-11-30T23:30:20.550420+00:00",
-"adzuna:coordinator": "2026-12-01T00:00:25.694864+00:00",
-"adzuna:supply chain": "2026-11-30T23:30:20.550420+00:00",
-"ashby:benchling|Benchling": "2026-12-01T00:25:14.441392+00:00",
-"ashby:cohere|Cohere": "2026-12-01T00:25:14.441392+00:00",
-"ashby:deel|Deel": "2026-12-01T00:25:14.441392+00:00",
-"ashby:flock|Flock": "2026-12-01T00:25:14.441392+00:00",
-"ashby:harvey|Harvey": "2026-12-01T00:25:14.441392+00:00",
-"ashby:hightouch|Hightouch": "2026-12-01T00:25:14.441392+00:00",
-"ashby:linear|Linear": "2026-12-01T00:25:14.441392+00:00",
-"ashby:mercury|Mercury": "2026-12-01T00:25:14.441392+00:00",
-"ashby:modal|Modal": "2026-12-01T00:25:14.441392+00:00",
-"ashby:notion|Notion": "2026-12-01T00:25:14.441392+00:00",
-"ashby:openai|OpenAI": "2026-12-01T00:25:14.441392+00:00",
-"ashby:perplexity|Perplexity": "2026-12-01T00:25:14.441392+00:00",
-"ashby:ramp|Ramp": "2026-12-01T00:25:14.441392+00:00",
-"ashby:replit|Replit": "2026-12-01T00:25:14.441392+00:00",
-"ashby:vanta|Vanta": "2026-12-01T00:25:14.441392+00:00",
-"ashby:watershed|Watershed": "2026-12-01T00:25:14.441392+00:00",
-"ashby:zapier|Zapier": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:affirm|Affirm": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:airbnb|Airbnb": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:airtable|Airtable": "2026-12-01T00:25:14.441392+00:00",
+"adzuna:analyst": "2026-12-01T00:30:20.134427+00:00",
+"adzuna:coordinator": "2026-12-01T00:30:20.134427+00:00",
+"adzuna:supply chain": "2026-12-01T00:30:20.134427+00:00",
+"ashby:benchling|Benchling": "2026-12-01T00:30:20.134427+00:00",
+"ashby:cohere|Cohere": "2026-12-01T00:30:20.134427+00:00",
+"ashby:deel|Deel": "2026-12-01T00:30:20.134427+00:00",
+"ashby:flock|Flock": "2026-12-01T00:30:20.134427+00:00",
+"ashby:harvey|Harvey": "2026-12-01T00:30:20.134427+00:00",
+"ashby:hightouch|Hightouch": "2026-12-01T00:30:20.134427+00:00",
+"ashby:linear|Linear": "2026-12-01T00:30:20.134427+00:00",
+"ashby:mercury|Mercury": "2026-12-01T00:30:20.134427+00:00",
+"ashby:modal|Modal": "2026-12-01T00:30:20.134427+00:00",
+"ashby:notion|Notion": "2026-12-01T00:30:20.134427+00:00",
+"ashby:openai|OpenAI": "2026-12-01T00:30:20.134427+00:00",
+"ashby:perplexity|Perplexity": "2026-12-01T00:30:20.134427+00:00",
+"ashby:ramp|Ramp": "2026-12-01T00:30:20.134427+00:00",
+"ashby:replit|Replit": "2026-12-01T00:30:20.134427+00:00",
+"ashby:vanta|Vanta": "2026-12-01T00:30:20.134427+00:00",
+"ashby:watershed|Watershed": "2026-12-01T00:30:20.134427+00:00",
+"ashby:zapier|Zapier": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:affirm|Affirm": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:airbnb|Airbnb": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:airtable|Airtable": "2026-12-01T00:30:20.134427+00:00",
 "greenhouse:amplitude|Amplitude": "2026-09-28T18:40:14.396884+00:00",
-"greenhouse:andurilindustries|Anduril": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:anthropic|Anthropic": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:apptronik|Apptronik": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:asana|Asana": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:attentive|Attentive": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:axon|Axon": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:betterment|Betterment": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:bombas|Bombas": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:brex|Brex": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:calendly|Calendly": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:carta|Carta": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:chime|Chime": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:cloudflare|Cloudflare": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:coinbase|Coinbase": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:coursera|Coursera": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:databricks|Databricks": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:datadog|Datadog": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:discord|Discord": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:doordashusa|DoorDash": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:dropbox|Dropbox": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:duolingo|Duolingo": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:elastic|Elastic": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:everlane|Everlane": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:faire|Faire": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:figma|Figma": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:fivetran|Fivetran": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:flatironhealth|Flatiron Health": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:flexport|Flexport": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:formlabs|Formlabs": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:gemini|Gemini": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:gitlab|GitLab": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:gomotive|Motive": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:gusto|Gusto": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:hellofresh|HelloFresh": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:hubspotjobs|HubSpot": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:instacart|Instacart": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:intercom|Intercom": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:justworks|Justworks": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:komodohealth|Komodo Health": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:lattice|Lattice": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:lucidmotors|Lucid Motors": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:lyft|Lyft": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:masterclass|MasterClass": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:misfitsmarket|Misfits Market": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:mixpanel|Mixpanel": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:modernhealth|Modern Health": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:mongodb|MongoDB": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:nextdoor|Nextdoor": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:nuro|Nuro": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:okta|Okta": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:oscar|Oscar Health": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:parachutehealth|Parachute Health": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:peloton|Peloton": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:pinterest|Pinterest": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:podium81|Podium": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:qualtrics|Qualtrics": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:reddit|Reddit": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:relativity|Relativity Space": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:robinhood|Robinhood": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:roblox|Roblox": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:samsara|Samsara": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:scaleai|Scale AI": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:sigmacomputing|Sigma Computing": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:sofi|SoFi": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:spacex|SpaceX": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:squarespace|Squarespace": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:stitchfix|Stitch Fix": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:stripe|Stripe": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:sweetgreen|Sweetgreen": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:tebra|Tebra": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:toast|Toast": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:twilio|Twilio": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:udemy|Udemy": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:vercel|Vercel": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:verkada|Verkada": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:waymo|Waymo": "2026-12-01T00:25:14.441392+00:00",
-"greenhouse:zocdoc|Zocdoc": "2026-12-01T00:25:14.441392+00:00",
-"himalayas:all": "2026-12-01T00:00:25.694864+00:00",
-"jobicy:usa": "2026-11-30T23:30:20.550420+00:00",
+"greenhouse:andurilindustries|Anduril": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:anthropic|Anthropic": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:apptronik|Apptronik": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:asana|Asana": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:attentive|Attentive": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:axon|Axon": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:betterment|Betterment": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:bombas|Bombas": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:brex|Brex": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:calendly|Calendly": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:carta|Carta": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:chime|Chime": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:cloudflare|Cloudflare": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:coinbase|Coinbase": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:coursera|Coursera": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:databricks|Databricks": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:datadog|Datadog": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:discord|Discord": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:doordashusa|DoorDash": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:dropbox|Dropbox": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:duolingo|Duolingo": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:elastic|Elastic": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:everlane|Everlane": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:faire|Faire": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:figma|Figma": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:fivetran|Fivetran": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:flatironhealth|Flatiron Health": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:flexport|Flexport": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:formlabs|Formlabs": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:gemini|Gemini": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:gitlab|GitLab": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:gomotive|Motive": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:gusto|Gusto": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:hellofresh|HelloFresh": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:hubspotjobs|HubSpot": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:instacart|Instacart": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:intercom|Intercom": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:justworks|Justworks": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:komodohealth|Komodo Health": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:lattice|Lattice": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:lucidmotors|Lucid Motors": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:lyft|Lyft": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:masterclass|MasterClass": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:misfitsmarket|Misfits Market": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:mixpanel|Mixpanel": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:modernhealth|Modern Health": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:mongodb|MongoDB": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:nextdoor|Nextdoor": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:nuro|Nuro": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:okta|Okta": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:oscar|Oscar Health": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:parachutehealth|Parachute Health": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:peloton|Peloton": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:pinterest|Pinterest": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:podium81|Podium": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:qualtrics|Qualtrics": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:reddit|Reddit": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:relativity|Relativity Space": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:robinhood|Robinhood": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:roblox|Roblox": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:samsara|Samsara": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:scaleai|Scale AI": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:sigmacomputing|Sigma Computing": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:sofi|SoFi": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:spacex|SpaceX": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:squarespace|Squarespace": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:stitchfix|Stitch Fix": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:stripe|Stripe": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:sweetgreen|Sweetgreen": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:tebra|Tebra": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:toast|Toast": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:twilio|Twilio": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:udemy|Udemy": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:vercel|Vercel": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:verkada|Verkada": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:waymo|Waymo": "2026-12-01T00:30:20.134427+00:00",
+"greenhouse:zocdoc|Zocdoc": "2026-12-01T00:30:20.134427+00:00",
+"himalayas:all": "2026-12-01T00:30:20.134427+00:00",
+"jobicy:usa": "2026-12-01T00:30:20.134427+00:00",
 "lever:aircall|Aircall": "2026-11-02T01:30:17.066178+00:00",
 "lever:brightwheel|brightwheel": "2026-11-30T10:05:16.013352+00:00",
-"lever:cscgeneration-2|CSC Generation": "2026-12-01T00:25:14.441392+00:00",
-"lever:greenlight|Greenlight": "2026-12-01T00:25:14.441392+00:00",
-"lever:highspot|Highspot": "2026-12-01T00:25:14.441392+00:00",
+"lever:cscgeneration-2|CSC Generation": "2026-12-01T00:30:20.134427+00:00",
+"lever:greenlight|Greenlight": "2026-12-01T00:30:20.134427+00:00",
+"lever:highspot|Highspot": "2026-12-01T00:30:20.134427+00:00",
 "lever:jobgether|Jobgether": "2026-10-05T20:56:35.253653+00:00",
-"lever:kpmg|KPMG": "2026-12-01T00:25:14.441392+00:00",
-"lever:outreach|Outreach": "2026-12-01T00:25:14.441392+00:00",
-"lever:palantir|Palantir": "2026-12-01T00:25:14.441392+00:00",
-"lever:shieldai|Shield AI": "2026-12-01T00:25:14.441392+00:00",
-"lever:spotify|Spotify": "2026-12-01T00:25:14.441392+00:00",
-"lever:veeva|Veeva Systems": "2026-12-01T00:25:14.441392+00:00",
-"lever:whoop|WHOOP": "2026-12-01T00:25:14.441392+00:00",
-"lever:zoox|Zoox": "2026-12-01T00:25:14.441392+00:00",
-"remoteok:all": "2026-12-01T00:00:25.694864+00:00",
-"smartrecruiters:AbbVie|AbbVie": "2026-12-01T00:25:14.441392+00:00",
-"smartrecruiters:BoschGroup|Bosch": "2026-12-01T00:25:14.441392+00:00",
-"smartrecruiters:Equinox|Equinox": "2026-12-01T00:25:14.441392+00:00",
-"smartrecruiters:Experian|Experian": "2026-12-01T00:25:14.441392+00:00",
-"smartrecruiters:IKEA|IKEA": "2026-12-01T00:25:14.441392+00:00",
-"smartrecruiters:Sephora|Sephora": "2026-12-01T00:25:14.441392+00:00",
-"smartrecruiters:ServiceNow|ServiceNow": "2026-12-01T00:25:14.441392+00:00",
-"smartrecruiters:Skechers|Skechers": "2026-12-01T00:25:14.441392+00:00",
-"smartrecruiters:Visa|Visa": "2026-12-01T00:25:14.441392+00:00",
-"smartrecruiters:WesternDigital|Western Digital": "2026-12-01T00:25:14.441392+00:00",
-"workday:3m.wd1.myworkdayjobs.com|3m|Search|3M": "2026-12-01T00:25:14.441392+00:00",
-"workday:abbott.wd5.myworkdayjobs.com|abbott|abbottcareers|Abbott": "2026-12-01T00:25:14.441392+00:00",
-"workday:adobe.wd5.myworkdayjobs.com|adobe|external_experienced|Adobe": "2026-12-01T00:25:14.441392+00:00",
-"workday:autodesk.wd1.myworkdayjobs.com|autodesk|Ext|Autodesk": "2026-12-01T00:25:14.441392+00:00",
-"workday:boeing.wd1.myworkdayjobs.com|boeing|EXTERNAL_CAREERS|Boeing": "2026-12-01T00:25:14.441392+00:00",
-"workday:capitalone.wd12.myworkdayjobs.com|capitalone|Capital_One|Capital One": "2026-12-01T00:25:14.441392+00:00",
-"workday:cardinalhealth.wd1.myworkdayjobs.com|cardinalhealth|EXT|Cardinal Health": "2026-12-01T00:25:14.441392+00:00",
-"workday:crowdstrike.wd5.myworkdayjobs.com|crowdstrike|crowdstrikecareers|CrowdStrike": "2026-12-01T00:25:14.441392+00:00",
-"workday:cvshealth.wd1.myworkdayjobs.com|cvshealth|CVS_Health_Careers|CVS Health": "2026-12-01T00:25:14.441392+00:00",
-"workday:generalmotors.wd5.myworkdayjobs.com|generalmotors|Careers_GM|General Motors": "2026-12-01T00:25:14.441392+00:00",
-"workday:globalhr.wd5.myworkdayjobs.com|globalhr|REC_RTX_Ext_Gateway|RTX": "2026-12-01T00:25:14.441392+00:00",
-"workday:hp.wd5.myworkdayjobs.com|hp|ExternalCareerSite|HP": "2026-12-01T00:25:14.441392+00:00",
-"workday:illumina.wd1.myworkdayjobs.com|illumina|illumina-careers|Illumina": "2026-12-01T00:25:14.441392+00:00",
-"workday:intel.wd1.myworkdayjobs.com|intel|External|Intel": "2026-12-01T00:25:14.441392+00:00",
-"workday:mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCareers|Mastercard": "2026-12-01T00:25:14.441392+00:00",
-"workday:mckesson.wd3.myworkdayjobs.com|mckesson|External_Careers|McKesson": "2026-12-01T00:25:14.441392+00:00",
-"workday:medtronic.wd1.myworkdayjobs.com|medtronic|MedtronicCareers|Medtronic": "2026-12-01T00:25:14.441392+00:00",
-"workday:motorolasolutions.wd5.myworkdayjobs.com|motorolasolutions|Careers|Motorola Solutions": "2026-12-01T00:25:14.441392+00:00",
-"workday:nike.wd1.myworkdayjobs.com|nike|nke|Nike": "2026-12-01T00:25:14.441392+00:00",
-"workday:nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite|NVIDIA": "2026-12-01T00:25:14.441392+00:00",
-"workday:paypal.wd1.myworkdayjobs.com|paypal|jobs|PayPal": "2026-12-01T00:25:14.441392+00:00",
-"workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site|Salesforce": "2026-12-01T00:25:14.441392+00:00",
-"workday:target.wd5.myworkdayjobs.com|target|targetcareers|Target": "2026-12-01T00:25:14.441392+00:00",
-"workday:thermofisher.wd5.myworkdayjobs.com|thermofisher|ThermoFisherCareers|Thermo Fisher": "2026-12-01T00:25:14.441392+00:00",
-"workday:workday.wd5.myworkdayjobs.com|workday|Workday|Workday": "2026-12-01T00:25:14.441392+00:00",
-"workday:zillow.wd5.myworkdayjobs.com|zillow|Zillow_Group_External|Zillow": "2026-12-01T00:25:14.441392+00:00",
-"wwr:all": "2026-12-01T00:15:15.292170+00:00"
+"lever:kpmg|KPMG": "2026-12-01T00:30:20.134427+00:00",
+"lever:outreach|Outreach": "2026-12-01T00:30:20.134427+00:00",
+"lever:palantir|Palantir": "2026-12-01T00:30:20.134427+00:00",
+"lever:shieldai|Shield AI": "2026-12-01T00:30:20.134427+00:00",
+"lever:spotify|Spotify": "2026-12-01T00:30:20.134427+00:00",
+"lever:veeva|Veeva Systems": "2026-12-01T00:30:20.134427+00:00",
+"lever:whoop|WHOOP": "2026-12-01T00:30:20.134427+00:00",
+"lever:zoox|Zoox": "2026-12-01T00:30:20.134427+00:00",
+"remoteok:all": "2026-12-01T00:30:20.134427+00:00",
+"smartrecruiters:AbbVie|AbbVie": "2026-12-01T00:30:20.134427+00:00",
+"smartrecruiters:BoschGroup|Bosch": "2026-12-01T00:30:20.134427+00:00",
+"smartrecruiters:Equinox|Equinox": "2026-12-01T00:30:20.134427+00:00",
+"smartrecruiters:Experian|Experian": "2026-12-01T00:30:20.134427+00:00",
+"smartrecruiters:IKEA|IKEA": "2026-12-01T00:30:20.134427+00:00",
+"smartrecruiters:Sephora|Sephora": "2026-12-01T00:30:20.134427+00:00",
+"smartrecruiters:ServiceNow|ServiceNow": "2026-12-01T00:30:20.134427+00:00",
+"smartrecruiters:Skechers|Skechers": "2026-12-01T00:30:20.134427+00:00",
+"smartrecruiters:Visa|Visa": "2026-12-01T00:30:20.134427+00:00",
+"smartrecruiters:WesternDigital|Western Digital": "2026-12-01T00:30:20.134427+00:00",
+"workday:3m.wd1.myworkdayjobs.com|3m|Search|3M": "2026-12-01T00:30:20.134427+00:00",
+"workday:abbott.wd5.myworkdayjobs.com|abbott|abbottcareers|Abbott": "2026-12-01T00:30:20.134427+00:00",
+"workday:adobe.wd5.myworkdayjobs.com|adobe|external_experienced|Adobe": "2026-12-01T00:30:20.134427+00:00",
+"workday:autodesk.wd1.myworkdayjobs.com|autodesk|Ext|Autodesk": "2026-12-01T00:30:20.134427+00:00",
+"workday:boeing.wd1.myworkdayjobs.com|boeing|EXTERNAL_CAREERS|Boeing": "2026-12-01T00:30:20.134427+00:00",
+"workday:capitalone.wd12.myworkdayjobs.com|capitalone|Capital_One|Capital One": "2026-12-01T00:30:20.134427+00:00",
+"workday:cardinalhealth.wd1.myworkdayjobs.com|cardinalhealth|EXT|Cardinal Health": "2026-12-01T00:30:20.134427+00:00",
+"workday:crowdstrike.wd5.myworkdayjobs.com|crowdstrike|crowdstrikecareers|CrowdStrike": "2026-12-01T00:30:20.134427+00:00",
+"workday:cvshealth.wd1.myworkdayjobs.com|cvshealth|CVS_Health_Careers|CVS Health": "2026-12-01T00:30:20.134427+00:00",
+"workday:generalmotors.wd5.myworkdayjobs.com|generalmotors|Careers_GM|General Motors": "2026-12-01T00:30:20.134427+00:00",
+"workday:globalhr.wd5.myworkdayjobs.com|globalhr|REC_RTX_Ext_Gateway|RTX": "2026-12-01T00:30:20.134427+00:00",
+"workday:hp.wd5.myworkdayjobs.com|hp|ExternalCareerSite|HP": "2026-12-01T00:30:20.134427+00:00",
+"workday:illumina.wd1.myworkdayjobs.com|illumina|illumina-careers|Illumina": "2026-12-01T00:30:20.134427+00:00",
+"workday:intel.wd1.myworkdayjobs.com|intel|External|Intel": "2026-12-01T00:30:20.134427+00:00",
+"workday:mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCareers|Mastercard": "2026-12-01T00:30:20.134427+00:00",
+"workday:mckesson.wd3.myworkdayjobs.com|mckesson|External_Careers|McKesson": "2026-12-01T00:30:20.134427+00:00",
+"workday:medtronic.wd1.myworkdayjobs.com|medtronic|MedtronicCareers|Medtronic": "2026-12-01T00:30:20.134427+00:00",
+"workday:motorolasolutions.wd5.myworkdayjobs.com|motorolasolutions|Careers|Motorola Solutions": "2026-12-01T00:30:20.134427+00:00",
+"workday:nike.wd1.myworkdayjobs.com|nike|nke|Nike": "2026-12-01T00:30:20.134427+00:00",
+"workday:nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite|NVIDIA": "2026-12-01T00:30:20.134427+00:00",
+"workday:paypal.wd1.myworkdayjobs.com|paypal|jobs|PayPal": "2026-12-01T00:30:20.134427+00:00",
+"workday:salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site|Salesforce": "2026-12-01T00:30:20.134427+00:00",
+"workday:target.wd5.myworkdayjobs.com|target|targetcareers|Target": "2026-12-01T00:30:20.134427+00:00",
+"workday:thermofisher.wd5.myworkdayjobs.com|thermofisher|ThermoFisherCareers|Thermo Fisher": "2026-12-01T00:30:20.134427+00:00",
+"workday:workday.wd5.myworkdayjobs.com|workday|Workday|Workday": "2026-12-01T00:30:20.134427+00:00",
+"workday:zillow.wd5.myworkdayjobs.com|zillow|Zillow_Group_External|Zillow": "2026-12-01T00:30:20.134427+00:00",
+"wwr:all": "2026-12-01T00:30:20.134427+00:00"
 },
 "keys": {
 "24 seven talent|procurement analyst supply chain|ny state campus": {
@@ -767131,9 +767131,37 @@
 "skip": "old",
 "t": "2026-12-01T00:00:25.694864+00:00"
 },
+"adzuna:5983677002": {
+"skip": "old",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983677054": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983677057": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983679800": {
+"skip": "old",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983679806": {
+"skip": "old",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983680058": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
 "adzuna:5983682770": {
 "skip": "title",
 "t": "2026-12-01T00:00:25.694864+00:00"
+},
+"adzuna:5983682861": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
 },
 "adzuna:5983683029": {
 "skip": "title",
@@ -767143,9 +767171,289 @@
 "skip": "title",
 "t": "2026-12-01T00:00:25.694864+00:00"
 },
+"adzuna:5983687544": {
+"skip": "old",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
 "adzuna:5983687806": {
 "skip": "title",
 "t": "2026-12-01T00:00:25.694864+00:00"
+},
+"adzuna:5983688643": {
+"skip": "old",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983690565": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983690792": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983690793": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983690798": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983690799": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983690801": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983690803": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983690805": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983690806": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983690807": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983690809": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983690811": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691436": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691439": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691452": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691453": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691458": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691462": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691464": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691467": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691471": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691473": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691480": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691510": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691529": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691540": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691559": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691595": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691605": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691618": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691620": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691651": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691665": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691670": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691685": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691741": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691771": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691792": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691796": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691820": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691825": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691848": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691851": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691856": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691871": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691872": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691878": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691881": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691883": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691884": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691889": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691893": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691900": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691901": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691908": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691913": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691914": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691980": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983691993": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983692080": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983692322": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983692323": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983692693": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983692736": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983693074": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983693090": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983693129": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
+"adzuna:5983693511": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
 },
 "affirm|customer operations associate i|remote us": {
 "alerted": true,
@@ -826455,6 +826763,10 @@
 "old": true,
 "t": "2026-11-29T00:50:16.693072+00:00"
 },
+"greenhouse:8241855": {
+"old": true,
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
 "greenhouse:8241857": {
 "alerted": true,
 "t": "2026-10-02T18:10:14.548001+00:00"
@@ -871135,6 +871447,10 @@
 "skip": "title",
 "t": "2026-11-30T04:20:20.552092+00:00"
 },
+"greenhouse:8946162002": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
+},
 "greenhouse:8946164002": {
 "skip": "title",
 "t": "2026-12-01T00:25:14.441392+00:00"
@@ -873502,6 +873818,10 @@
 "greenhouse:8962601002": {
 "skip": "title",
 "t": "2026-11-26T00:05:12.597584+00:00"
+},
+"greenhouse:8962625002": {
+"skip": "title",
+"t": "2026-12-01T00:30:20.134427+00:00"
 },
 "greenhouse:8962627002": {
 "skip": "title",
@@ -961556,10 +961876,6 @@
 "skip": "title",
 "t": "2026-10-23T16:45:15.876702+00:00"
 },
-"lever:8fead48b-92ca-46cc-bb8b-bd31d7e08bfc": {
-"skip": "title",
-"t": "2026-10-02T00:30:15.780458+00:00"
-},
 "lever:8ff949d9-f61e-4d91-9ff2-81252f44c0ab": {
 "skip": "title",
 "t": "2026-10-05T10:40:14.339704+00:00"
@@ -962551,10 +962867,6 @@
 "lever:9f30b1a9-9637-431b-ad46-83ba696108bd": {
 "skip": "title",
 "t": "2026-10-07T23:40:13.766899+00:00"
-},
-"lever:9f52de5f-e9a7-4a0b-975c-c8b2ca359f16": {
-"skip": "title",
-"t": "2026-10-02T00:30:15.780458+00:00"
 },
 "lever:9f649921-9c3d-43c3-aeb6-96bd45847a35": {
 "skip": "title",
@@ -968159,10 +968471,6 @@
 "lever:f4c4c9f0-4bba-4800-91b5-7dbd61208ac1": {
 "old": true,
 "t": "2026-11-23T23:20:15.634321+00:00"
-},
-"lever:f5059043-08f9-4225-b9ea-c462a7c60224": {
-"skip": "title",
-"t": "2026-10-02T00:30:15.780458+00:00"
 },
 "lever:f50f91da-3f44-45a0-b956-3d09d49e083f": {
 "skip": "title",
@@ -995795,10 +996103,6 @@
 "workday:JR2026577": {
 "skip": "senior",
 "t": "2026-10-31T00:40:14.879904+00:00"
-},
-"workday:JR2026679": {
-"skip": "title",
-"t": "2026-10-02T00:30:15.780458+00:00"
 },
 "workday:JR2026726": {
 "skip": "title",
@@ -1026426,10 +1026730,10 @@
 },
 "last_adzuna": "2026-10-05T20:56:35.253653+00:00",
 "last_poll": {
-"adzuna": "2026-12-01T00:00:25.694864+00:00",
-"himalayas": "2026-12-01T00:00:25.694864+00:00",
-"jobicy": "2026-11-30T23:30:20.550420+00:00",
-"remoteok": "2026-12-01T00:00:25.694864+00:00",
-"wwr": "2026-12-01T00:15:15.292170+00:00"
+"adzuna": "2026-12-01T00:30:20.134427+00:00",
+"himalayas": "2026-12-01T00:30:20.134427+00:00",
+"jobicy": "2026-12-01T00:30:20.134427+00:00",
+"remoteok": "2026-12-01T00:30:20.134427+00:00",
+"wwr": "2026-12-01T00:30:20.134427+00:00"
 }
 }
